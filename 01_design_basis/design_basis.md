@@ -4,8 +4,8 @@
 | :--- | :--- |
 | **Document ID** | `DB-001` |
 | **Version** | `v0.1 — Draft` *(update to `v1.0 — Frozen` at Week 1 Sunday Gate)* |
-| **Author** | `[Your Name]` |
-| **Last Updated** | `[YYYY-MM-DD]` |
+| **Author** | `[Louis Huang]` |
+| **Last Updated** | `[2026-12-24]` |
 | **Downstream Consumers** | `02_simulation/python/`, `03_drawings_cad/`, `04_economics_lca_safety/`, `05_brief/` |
 
 ### Revision Log
