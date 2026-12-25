@@ -34,7 +34,7 @@
 | **Estimated Green Wood Feed (as-received)** | `~100,000` *(INITIAL TARGET)* | `tpa wb` | At ~50 wt% wb moisture | Calc |
 | **Project Operating Life** | `[TBD — e.g., 20]` | `yr` | Used in Week 5 DCF / NPV | `[REF-XX]` |
 | **Plant Site Zone (Generic)** | `[e.g., BC Interior or Coastal sawmill corridor]` | — | Colocated or short-haul from sawmill residue | Project Basis |
-| **Target Export Port** | `[e.g., Port of Vancouver or Prince Rupert]` | — | Check deep-sea bulk/container terminal access | Project Basis |
+| **Target Export Port** | `Port of Vancouver` | — | Check deep-sea bulk/container terminal access | Project Basis |
 | **Ambient Reference Temperature (`T_ref`)** | `[TBD — e.g., 15 or 25]` | `°C` | Thermodynamic enthalpy datum | Basis |
 | **Ambient Reference Pressure (`P_ref`)** | `101.325` | `kPa` | Sea-level basis | Standard |
 | **Site Ambient Air Humidity (design)** | `[TBD]` | `% RH` | Affects dryer duty & post-gate re-wetting | `[REF-XX]` |
