@@ -27,20 +27,20 @@
 | Parameter | Value / Placeholder | Units | Basis / Notes | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | **Finished Biocarbon Output (dry)** | `15,000` *(INITIAL TARGET)* | `tpa db` | Post-leach, post-briquette dry product | Project Basis |
-| **Target Plant Availability / Operating Hours** | `[TBD — e.g., 8,000]` | `hr/yr` | Account for scheduled kiln turnarounds | `[REF-XX]` |
+| **Target Plant Availability / Operating Hours** | `[TBD — 8,100]` | `hr/yr` | Account for scheduled kiln turnarounds | `[REF-XX]` |
 | **Nominal Stream Factor** | `[Calculated: hr/8760]` | `%` | Derived from operating hours | Calc |
 | **Nominal Biocarbon Rate** | `[Calculated]` | `kg/hr db` | Output / Operating Hours | Calc |
 | **Estimated Dry Wood Feed (auto-updated in Py)** | `~50,000` *(INITIAL TARGET)* | `tpa db` | Dependent on char yield & leaching loss | Calc |
 | **Estimated Green Wood Feed (as-received)** | `~100,000` *(INITIAL TARGET)* | `tpa wb` | At ~50 wt% wb moisture | Calc |
 | **Project Operating Life** | `[TBD — e.g., 20]` | `yr` | Used in Week 5 DCF / NPV | `[REF-XX]` |
-| **Plant Site Zone (Generic)** | `[e.g., BC Interior or Coastal sawmill corridor]` | — | Colocated or short-haul from sawmill residue | Project Basis |
-| **Target Export Port** | `Port of Vancouver` | — | Check deep-sea bulk/container terminal access | Project Basis |
-| **Ambient Reference Temperature (`T_ref`)** | `[TBD — e.g., 15 or 25]` | `°C` | Thermodynamic enthalpy datum | Basis |
+| **Plant Site Zone (Generic)** | `Coastal sawmill corridor` | — | Colocated or short-haul from sawmill residue | Project Basis |
+| **Target Export Port** | `Port of Vancouver to Shanghai` | — | Check deep-sea bulk/container terminal access | Project Basis |
+| **Ambient Reference Temperature (`T_ref`)** | `15` | `°C` | Thermodynamic enthalpy datum | Basis |
 | **Ambient Reference Pressure (`P_ref`)** | `101.325` | `kPa` | Sea-level basis | Standard |
 | **Site Ambient Air Humidity (design)** | `[TBD]` | `% RH` | Affects dryer duty & post-gate re-wetting | `[REF-XX]` |
-| **Primary Electricity Source** | `[e.g., BC Hydro industrial grid]` | — | Verify current tariff & emission factor | `[REF-XX]` |
-| **Startup / Backup Fuel** | `[e.g., Natural gas / propane]` | — | Kiln preheat & upset trimming only | Basis |
-| **Process / Wash Water Source** | `[Municipal / industrial surface water + RO/DI]` | — | Verify water-treatment discharge constraint | Basis |
+| **Primary Electricity Source** | `BC Hydro industrial grid` | — | Verify current tariff & emission factor | `[REF-XX]` |
+| **Startup / Backup Fuel** | `Natural gas` | — | Kiln preheat & upset trimming only | Basis |
+| **Process / Wash Water Source** | `Municipal surface water + RO/DI` | — | Verify water-treatment discharge constraint | Basis |
 
 ---
 
