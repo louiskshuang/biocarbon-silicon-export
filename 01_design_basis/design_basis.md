@@ -73,7 +73,7 @@
 | **Nitrogen (N)** | `0.10` | — | `wt%` | `db` | `[REF-01]` |
 | **Sulfur (S)** | `0.02` | — | `wt%` | `db` | `[REF-01]` |
 | **Oxygen (O)** | `40.48` | — | `wt%` | `db` | *Calc* |
-| *Ultimate Sum Check (incl. ash if db)* | *100.0* | — | `wt%` | `db` | *Check* |
+| *Ultimate Sum Check with halides* | *100.0* | — | `wt%` | `db` | *Check* |
 
 ### 2.3 Feedstock Ash Oxides & Trace Elements *(Critical for MG-Si / Semiconductor)*
 | Element / Oxide | Nominal | Low – High Range | Std Dev (for SPC) | Units | Notes | Source |
