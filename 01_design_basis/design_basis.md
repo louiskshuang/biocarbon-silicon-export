@@ -49,29 +49,29 @@
 ### 2.1 Feedstock Identity & Physical Properties
 | Parameter | Nominal | Low / High Range | Units | Notes | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Wood Species / Blend** | `[e.g., Douglas fir or SPF softwood]` | — | — | Specify bark-free vs. bark wt% (bark raises ash) | `[REF-XX]` |
-| **Residue Form** | `[Sawmill chips / shavings / sawdust]` | — | — | Must match reactor feed tolerance | `[REF-XX]` |
-| **Bark Content** | `[TBD]` | `[Low – High]` | `wt% db` | Major driver of Ca, K, and total ash | `[REF-XX]` |
-| **As-Received Moisture** | `[TBD — ~50 init.]` | `[Low – High]` | `wt% wb` | Input to Monte Carlo moisture drift | `[REF-XX]` |
-| **Target Dryer Outlet Moisture** | `[TBD — ~10 init.]` | `[Low – High]` | `wt% wb` | Entering pyrolysis kiln | `[REF-XX]` |
-| **Bulk Density (as-received)** | `[TBD]` | `[Low – High]` | `kg/m³` | Silo, conveyor, and truck volume sizing | `[REF-XX]` |
-| **Particle Size (`d50` / max screen)** | `[TBD]` | `[Min – Max]` | `mm` | Heat transfer limit in slow pyrolysis | `[REF-XX]` |
-| **Specific Heat Capacity (`Cp,dry`)** | `[TBD]` | — | `kJ/(kg·K)` | Correlation vs. temperature if used | `[REF-XX]` |
-| **HHV (dry basis)** | `[TBD]` | `[Low – High]` | `MJ/kg db` | Cross-check via Channiwala–Parikh or lit | `[REF-XX]` |
-| **LHV (dry basis)** | `[TBD]` | `[Low – High]` | `MJ/kg db` | Adjust for H content | `[REF-XX]` |
+| **Wood Species / Blend** | `Douglas fir` | — | — | Specify bark-free vs. bark wt% (bark raises ash) | `[REF-02a]` |
+| **Residue Form** | `Sawmill chips` | — | — | Must match reactor feed tolerance | Project Basis |
+| **Bark Content** | `1.0` | `0.5 - 2.0` | `wt% db` | Major driver of Ca, K, and total ash | `[REF-02b]` + Choice |
+| **As-Received Moisture** | `50` | `48-54` | `wt% wb` | Input to Monte Carlo moisture drift | `[REF-02c]` |
+| **Target Dryer Outlet Moisture** | `10.0` | `10.0 - 15.0` | `wt% wb` | Entering pyrolysis kiln | `[REF-02d]` |
+| **Bulk Density (as-received)** | `266` | `250-350` | `kg/m³` | Silo, conveyor, and truck volume sizing | `[REF-02e]` + Calc |
+| **Particle Size (`d50` / max screen)** | `15.0` | `5.0 – 30.0` | `mm` | Heat transfer limit in slow pyrolysis | `[REF-02f]` |
+| **Specific Heat Capacity (`Cp,dry`)** | `2.7` | — | `kJ/(kg·K)` | Correlation vs. temperature if used | `[REF-02g]` |
+| **HHV (dry basis)** | `21.05` | `[Low – High]` | `MJ/kg db` | Cross-check via Channiwala–Parikh or lit | `[REF-02h]` |
+| **LHV (dry basis)** | `19.68` | `[Low – High]` | `MJ/kg db` | Adjust for H content | `[REF-02h]` |
 
 ### 2.2 Proximate & Ultimate Analysis
 | Property | Nominal | Std Dev / CV (%) | Units | Basis | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Moisture (as-received)** | `Not reported` | `Not reported` | `wt%` | `wb` | `[REF-01]` |
-| **Volatile Matter (VM)** | `81.50` | `Not reported` | `wt%` | `db` | `[REF-01]` |
-| **Fixed Carbon (FC)** | `17.70` | `Not reported` | `wt%` | `db` | `[REF-01]` |
-| **Ash content** | `0.80` | `Not reported` | `wt%` | `db` | `[REF-01]` |
+| **Moisture (as-received)** | `Not reported` | `Not reported` | `wt%` | `wb` | `[REF-02h]` |
+| **Volatile Matter (VM)** | `81.50` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
+| **Fixed Carbon (FC)** | `17.70` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
+| **Ash content** | `0.80` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
 | *Proximate Sum Check (VM + FC + Ash)* | *100.0* | — | `wt%` | `db` | *Check* |
-| **Carbon (C)** | `52.30` | — | `wt%` | `db` | `[REF-01]` |
-| **Hydrogen (H)** | `6.30` | — | `wt%` | `db` | `[REF-01]` |
-| **Nitrogen (N)** | `0.10` | — | `wt%` | `db` | `[REF-01]` |
-| **Sulfur (S)** | `0.02` | — | `wt%` | `db` | `[REF-01]` |
+| **Carbon (C)** | `52.30` | — | `wt%` | `db` | `[REF-02h]` |
+| **Hydrogen (H)** | `6.30` | — | `wt%` | `db` | `[REF-02h]` |
+| **Nitrogen (N)** | `0.10` | — | `wt%` | `db` | `[REF-02h]` |
+| **Sulfur (S)** | `0.02` | — | `wt%` | `db` | `[REF-02h` |
 | **Oxygen (O)** | `40.48` | — | `wt%` | `db` | *Calc* |
 | *Ultimate Sum Check with halides* | *100.0* | — | `wt%` | `db` | *Check* |
 
@@ -364,8 +364,14 @@
 
 | ID | Author / Org | Year | Title / Journal / Standard | Key Data Extracted | Confidence (`H/M/L`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `[REF-01]` | `Phyllis2` | `1998 & 1989` | `Database` | `Douglas fir proximate and ultimate analysis (mixed with #231 and #1244)` | `M` |
-| `[REF-02]` | `[TBD]` | `[YYYY]` | `[Paper / Report]` | `[e.g., Slow pyrolysis yields at 550–600°C]` | `[H/M/L]` |
+| `[REF-02a]` | `Canadian Wood` | `2023` | `Document` | `BC lumber grades and species` | `H` |
+| `[REF-02b]` | `Moisture content in wood chips: Implications for kraft pulping` | `2024` | `Article` | `Moisture and bark content in wood chips` | `M` |
+| `[REF-02c]` | `X. He, A. K. Lau, S. Sokhansanj, C. J. Lim, X. T. Bi, and S. Melin` | `2014` | `Article` | `Initial moisture content of DF chips` | `M` |
+| `[REF-02d]` | `H. E. Prokkola, M. Kuokkanen, T. Kuokkanen, and U. Lassi` | `2014` | `Article` | `Moisture content of biomass feedstock after drying` | `M` |
+| `[REF-02e]` | `Weyerhaeuser company` | `1979` | `Article` | `Bulk density (loose) of Douglas fir` | `M` |
+| `[REF-02f]` | `Kaisirui` | `2026` | `Website` | `Wood chip sizing` | `L` |
+| `[REF-02g]` | `L. E. Hasburgh and C. R. Boardman` | `2023` | `Article` | `DF chips heat capacity during pyrolysis` | `M` |
+| `[REF-02h]` | `Phyllis2` | `1998 & 1989` | `Database` | `Douglas fir proximate and ultimate analysis (mixed with #231 and #1244)` | `H` |
 | `[REF-03]` | `[TBD]` | `[YYYY]` | `[Paper / Report]` | `[e.g., Acid-leaching B/P/Fe/Al removal]` | `[H/M/L]` |
 | `[REF-04]` | `[TBD]` | `[YYYY]` | `[Supplier / MG-Si paper]` | `[e.g., MG-Si grade specs & petcoke baseline]` | `[H/M/L]` |
 | `[REF-05]` | `[TBD]` | `[YYYY]` | `[Port / Freight / Gov EF doc]` | `[e.g., Rail/ocean freight & CO₂e factors]` | `[H/M/L]` |
