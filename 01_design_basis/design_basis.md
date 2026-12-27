@@ -63,17 +63,17 @@
 ### 2.2 Proximate & Ultimate Analysis
 | Property | Nominal | Std Dev / CV (%) | Units | Basis | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Moisture (as-received)** | `[TBD]` | `[TBD]` | `wt%` | `wb` | `[REF-XX]` |
-| **Volatile Matter (VM)** | `[TBD]` | `[TBD]` | `wt%` | `db` | `[REF-XX]` |
-| **Fixed Carbon (FC)** | `[TBD]` | `[TBD]` | `wt%` | `db` | `[REF-XX]` |
-| **Ash** | `[TBD]` | `[TBD]` | `wt%` | `db` | `[REF-XX]` |
+| **Moisture (as-received)** | `Not reported` | `Not reported` | `wt%` | `wb` | `[REF-01]` |
+| **Volatile Matter (VM)** | `81.50` | `Not reported` | `wt%` | `db` | `[REF-01]` |
+| **Fixed Carbon (FC)** | `17.70` | `Not reported` | `wt%` | `db` | `[REF-01]` |
+| **Ash content** | `0.80` | `Not reported` | `wt%` | `db` | `[REF-01]` |
 | *Proximate Sum Check (VM + FC + Ash)* | *100.0* | — | `wt%` | `db` | *Check* |
-| **Carbon (C)** | `[TBD]` | — | `wt%` | `[db or daf]` | `[REF-XX]` |
-| **Hydrogen (H)** | `[TBD]` | — | `wt%` | `[db or daf]` | `[REF-XX]` |
-| **Nitrogen (N)** | `[TBD]` | — | `wt%` | `[db or daf]` | `[REF-XX]` |
-| **Sulfur (S)** | `[TBD]` | — | `wt%` | `[db or daf]` | `[REF-XX]` |
-| **Oxygen (O, by difference)** | `[TBD]` | — | `wt%` | `[db or daf]` | *Calc* |
-| *Ultimate Sum Check (incl. ash if db)* | *100.0* | — | `wt%` | `[db or daf]` | *Check* |
+| **Carbon (C)** | `52.30` | — | `wt%` | `db` | `[REF-01]` |
+| **Hydrogen (H)** | `6.30` | — | `wt%` | `db` | `[REF-01]` |
+| **Nitrogen (N)** | `0.10` | — | `wt%` | `db` | `[REF-01]` |
+| **Sulfur (S)** | `0.02` | — | `wt%` | `db` | `[REF-01]` |
+| **Oxygen (O)** | `40.48` | — | `wt%` | `db` | *Calc* |
+| *Ultimate Sum Check (incl. ash if db)* | *100.0* | — | `wt%` | `db` | *Check* |
 
 ### 2.3 Feedstock Ash Oxides & Trace Elements *(Critical for MG-Si / Semiconductor)*
 | Element / Oxide | Nominal | Low – High Range | Std Dev (for SPC) | Units | Notes | Source |
@@ -364,7 +364,7 @@
 
 | ID | Author / Org | Year | Title / Journal / Standard | Key Data Extracted | Confidence (`H/M/L`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `[REF-01]` | `[TBD]` | `[YYYY]` | `[Paper / Report / Textbook]` | `[e.g., Softwood proximate/ultimate]` | `[H/M/L]` |
+| `[REF-01]` | `Phyllis2` | `1998 & 1989` | `Database` | `Douglas fir proximate and ultimate analysis (mixed with #231 and #1244)` | `M` |
 | `[REF-02]` | `[TBD]` | `[YYYY]` | `[Paper / Report]` | `[e.g., Slow pyrolysis yields at 550–600°C]` | `[H/M/L]` |
 | `[REF-03]` | `[TBD]` | `[YYYY]` | `[Paper / Report]` | `[e.g., Acid-leaching B/P/Fe/Al removal]` | `[H/M/L]` |
 | `[REF-04]` | `[TBD]` | `[YYYY]` | `[Supplier / MG-Si paper]` | `[e.g., MG-Si grade specs & petcoke baseline]` | `[H/M/L]` |
