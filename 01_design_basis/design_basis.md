@@ -61,39 +61,40 @@
 | **LHV (dry basis)** | `19.68` | `[Low – High]` | `MJ/kg db` | Adjust for H content | `[REF-02h]` |
 
 ### 2.2 Proximate & Ultimate Analysis
-| Property | Nominal | Std Dev / CV (%) | Units | Basis | Source |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Moisture (as-received)** | `Not reported` | `Not reported` | `wt%` | `wb` | `[REF-02h]` |
-| **Volatile Matter (VM)** | `81.50` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
-| **Fixed Carbon (FC)** | `17.70` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
-| **Ash content** | `0.80` | `Not reported` | `wt%` | `db` | `[REF-02h]` |
-| *Proximate Sum Check (VM + FC + Ash)* | *100.0* | — | `wt%` | `db` | *Check* |
-| **Carbon (C)** | `52.30` | — | `wt%` | `db` | `[REF-02h]` |
-| **Hydrogen (H)** | `6.30` | — | `wt%` | `db` | `[REF-02h]` |
-| **Nitrogen (N)** | `0.10` | — | `wt%` | `db` | `[REF-02h]` |
-| **Sulfur (S)** | `0.02` | — | `wt%` | `db` | `[REF-02h` |
-| **Oxygen (O)** | `40.48` | — | `wt%` | `db` | *Calc* |
-| *Ultimate Sum Check with halides* | *100.0* | — | `wt%` | `db` | *Check* |
+| Property | Nominal | Units | Basis | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **Moisture (as-received)** | `Not reported` | `wt%` | `wb` | `[REF-02h]` |
+| **Volatile Matter (VM)** | `81.50` | `wt%` | `db` | `[REF-02h]` |
+| **Fixed Carbon (FC)** | `17.70` | `wt%` | `db` | `[REF-02h]` |
+| **Ash content** | `0.80` | `wt%` | `db` | `[REF-02h]` |
+| *Proximate Sum Check (VM + FC + Ash)* | *100.0* | `wt%` | `db` | *Check* |
+| **Carbon (C)** | `52.30` | `wt%` | `db` | `[REF-02h]` |
+| **Hydrogen (H)** | `6.30` | `wt%` | `db` | `[REF-02h]` |
+| **Nitrogen (N)** | `0.10` | `wt%` | `db` | `[REF-02h]` |
+| **Sulfur (S)** | `0.02` | `wt%` | `db` | `[REF-02h` |
+| **Oxygen (O)** | `40.48` | `wt%` | `db` | *Calc* |
+| *Ultimate Sum Check with halides* | *100.0* | `wt%` | `db` | *Check* |
 
 ### 2.3 Feedstock Ash Oxides & Trace Elements *(Critical for MG-Si / Semiconductor)*
-| Element / Oxide | Nominal | Low – High Range | Std Dev (for SPC) | Units | Notes | Source |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SiO₂** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Inert/low issue vs. Al/Fe/Ti in Si furnace | `[REF-XX]` |
-| **CaO** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Typically dominant softwood ash oxide | `[REF-XX]` |
-| **K₂O** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Catalyzes cracking; lowers ash melting pt | `[REF-XX]` |
-| **MgO** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | — | `[REF-XX]` |
-| **Na₂O** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Alkali slagging / kiln fouling | `[REF-XX]` |
-| **Fe₂O₃** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Tracks Fe impurity carry-over | `[REF-XX]` |
-| **Al₂O₃** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Tracks Al impurity carry-over | `[REF-XX]` |
-| **P₂O₅** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Tracks P impurity (hard dopant!) | `[REF-XX]` |
-| **TiO₂** (in ash) | `[TBD]` | `[TBD]` | — | `wt% of ash` | Tracks Ti carry-over | `[REF-XX]` |
-| **Boron (B)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Critical p-type dopant in polysilicon | `[REF-XX]` |
-| **Phosphorus (P)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Critical n-type dopant in polysilicon | `[REF-XX]` |
-| **Iron (Fe)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Key MG-Si grade limiter | `[REF-XX]` |
-| **Aluminum (Al)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Key MG-Si grade limiter | `[REF-XX]` |
-| **Titanium (Ti)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Downstream purification burden | `[REF-XX]` |
-| **Calcium (Ca)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | Impacts furnace slag & leaching acid demand | `[REF-XX]` |
-| **Potassium (K)** *(raw wood)* | `[TBD]` | `[TBD]` | `[TBD]` | `ppmw db` | High leachability; alkali carryover | `[REF-XX]` |
+| Element / Oxide | Nominal | Units | Notes | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| **SiO₂** (in ash) | `12.26` | `wt% of ash` | Inert/low issue vs. Al/Fe/Ti in Si furnace | `[REF-02h]` |
+| **CaO** (in ash) | `37.08` | `wt% of ash` | Typically dominant softwood ash oxide | `[REF-02h]` |
+| **K₂O** (in ash) | `17.00` | `wt% of ash` | Catalyzes cracking; lowers ash melting pt | `[REF-02h]` |
+| **MgO** (in ash) | `5.86` | `wt% of ash` | — | `[REF-02h]` |
+| **Cl** (in ash) | `0.01` | `wt% of ash` | — | `[REF-02h]` |
+| **Na₂O** (in ash) | `3.16` | `wt% of ash` | Alkali slagging / kiln fouling | `[REF-02h]` |
+| **Fe₂O₃** (in ash) | `4.24` | `wt% of ash` | Tracks Fe impurity carry-over | `[REF-02h]` |
+| **Al₂O₃** (in ash) | `2.83` | `wt% of ash` | Tracks Al impurity carry-over | `[REF-02h]` |
+| **P₂O₅** (in ash) | `1.86` | `wt% of ash` | Tracks P impurity (hard dopant!) | `[REF-02h]` |
+| **TiO₂** (in ash) | `0.08` | `wt% of ash` | Tracks Ti carry-over | `[REF-02h]` |
+| **Boron (B)** *(raw wood)* | `NOT RECORDED` | `ppmw db` | Critical p-type dopant in polysilicon | `[REF-XX]` |
+| **Phosphorus (P)** *(raw wood)* | `65` | `ppmw db` | Critical n-type dopant in polysilicon | Calc |
+| **Iron (Fe)** *(raw wood)* | `237` | `ppmw db` | Key MG-Si grade limiter | Calc |
+| **Aluminum (Al)** *(raw wood)* | `120` | `ppmw db` | Key MG-Si grade limiter | Calc |
+| **Titanium (Ti)** *(raw wood)* | `3.8` | `ppmw db` | Downstream purification burden | Calc |
+| **Calcium (Ca)** *(raw wood)* | `2120` | `ppmw db` | Impacts furnace slag & leaching acid demand | Calc |
+| **Potassium (K)** *(raw wood)* | `1129` | `ppmw db` | High leachability; alkali carryover | Calc |
 
 ---
 
@@ -371,7 +372,7 @@
 | `[REF-02e]` | `Weyerhaeuser company` | `1979` | `Article` | `Bulk density (loose) of Douglas fir` | `M` |
 | `[REF-02f]` | `Kaisirui` | `2026` | `Website` | `Wood chip sizing` | `L` |
 | `[REF-02g]` | `L. E. Hasburgh and C. R. Boardman` | `2023` | `Article` | `DF chips heat capacity during pyrolysis` | `M` |
-| `[REF-02h]` | `Phyllis2` | `1998 & 1989` | `Database` | `Douglas fir proximate and ultimate analysis (mixed with #231 and #1244)` | `H` |
+| `[REF-02h]` | `Phyllis2` | `1998 & 1989` | `Database` | `Douglas fir proximate and ultimate analysis (data from #231, #765, and #1244)` | `M` |
 | `[REF-03]` | `[TBD]` | `[YYYY]` | `[Paper / Report]` | `[e.g., Acid-leaching B/P/Fe/Al removal]` | `[H/M/L]` |
 | `[REF-04]` | `[TBD]` | `[YYYY]` | `[Supplier / MG-Si paper]` | `[e.g., MG-Si grade specs & petcoke baseline]` | `[H/M/L]` |
 | `[REF-05]` | `[TBD]` | `[YYYY]` | `[Port / Freight / Gov EF doc]` | `[e.g., Rail/ocean freight & CO₂e factors]` | `[H/M/L]` |
